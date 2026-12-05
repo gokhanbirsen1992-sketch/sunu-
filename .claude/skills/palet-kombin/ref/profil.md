@@ -52,6 +52,7 @@ Akdeniz smart-casual, İtalyan silüet: yumuşak omuzlu astarsız ceket, yüksek
 - Yağmur botu almayacak; mevcut süet chelsea'yı yağmurda da giyecek. Karar verildi, tekrar önerme.
 - Tütün kaban ile taba mont aynı parça ve eskiden vardı; yeni kaban alınmadı.
 - Denim istemiyor; önerme.
+- Tişört poliklinikte sorun değil (kullanıcı beyanı): ekru ve haki tişört hastane içi tek katman olarak geçerli. 'Tişört hastanede olmaz' kuralı kaldırıldı. Haftalık karışım: gömlek 2-3, polo 1-2, tişört 1 gün.
 - Tütün ve koyu zeytin örgü polo uzun kol ama ince, 30 °C poliklinikte terletmiyor (kullanıcı beyanı). Üç polo da hastane içi tek katman olarak geçerli. Haftalık plan: 2 gün polo + 3 gün gömlek; yalnızca gömlek dizme.
 - Renkli parçalar (pas, bordo, hardal): her biri haftada EN FAZLA bir gün; bu üst sınır, kota değil. Her hafta hepsini giydirme. Haftada 0-1 renkli gün varsayılan, hafta hafta değiştir; bazı haftalar tamamen sakin olabilir.
 - Seyahatte az parça ister: 8 gün için 19 parçayı reddetti. Varsayılan küçük bavul, tekrar giyimli plan.

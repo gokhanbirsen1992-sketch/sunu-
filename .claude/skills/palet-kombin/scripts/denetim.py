@@ -47,7 +47,7 @@ if len(deri) > 1: warn.append(f"C deri tonu tek değil: {sorted(deri)} (kemerli 
 aile = {"Ekru": "ekru", "Kum/krem": "ekru", "Koyu yeşil": "yesil", "Koyu zeytin": "yesil", "Zeytin": "yesil", "Haki": "yesil",
         "Çikolata": "kahve", "Koyu kahve": "kahve"}
 fam = lambda c: aile.get(c, c)
-ic = [g for g in G if g["matris"] in ("Gömlek", "Örgü polo")]
+ic = [g for g in G if g["matris"] in ("Gömlek", "Örgü polo", "Tişört")]
 orta = [None] + [g for g in G if g["matris"] in ("Kazak", "Hırka")]
 pant = [g for g in G if g["matris"] == "Pantolon"]
 seen = set(); use = {}
@@ -62,7 +62,7 @@ for i, o, p in itertools.product(ic, orta, pant):
     seen.add(key)
     for x in (i, o, p):
         if x: use[(x["urun"], x["renk"])] = use.get((x["urun"], x["renk"]), 0) + 1  # aynı parçadan iki adet tek sayılır
-print(f"Hastane içi kombin (blazersiz, tişörtsüz): {len(seen)}  | vurgu parça: {nv}/{s['hastane_vurgu_max']}")
+print(f"Hastane içi kombin (blazersiz): {len(seen)}  | vurgu parça: {nv}/{s['hastane_vurgu_max']}")
 for g in ic + orta[1:] + pant:
     n = use.get((g["urun"], g["renk"]), 0)
     print(f"  {g['no']:>2} {g['urun']:10} {g['renk']:12} {n}")
