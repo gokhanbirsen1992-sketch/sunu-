@@ -5,7 +5,7 @@
 - Çocuk gastroenteroloji uzmanı, Antalya. Hastanede önlük yok; blazer rutin günde giyilmez, yalnızca toplantıda. Gün boyu görünen: iç katman + pantolon + ayakkabı.
 - Bakım (kuru temizleme, elde yıkama) sorun değil.
 - Blazer yalnızca toplantı, kongre ve özel gün için (kullanıcı kararı). Rutin hastane git-gelinde blazer önerme. Git-gel katmanı: ılık gün camel hırka veya ekru kazak, serin gün tütün mont, yağmur bej trençkot.
-- Poliklinik içi 30 °C'yi buluyor (kullanıcı beyanı). Hastane içi kombin TEK KATMAN: poplin gömlek (kol kıvrık) veya kısa kol polo + pantolon. Kazak, hırka, merino uzun kol polo içeride giyilmez; yalnızca dışarı çıkış veya serin gün katmanı. Renk yükünü gömlek taşır.
+- Poliklinik içi 30 °C'yi buluyor (kullanıcı beyanı). Hastane içi kombin TEK KATMAN: poplin gömlek (kol kıvrık) veya kısa kol polo + pantolon. Kazak ve hırka içeride giyilmez (polo serbest); yalnızca dışarı çıkış veya serin gün katmanı. Renk yükünü gömlek taşır.
 
 ## Beden (çözülmedi, önce sor)
 - Kullanıcı beyanı: bel çevresi 100 cm (büyük ihtimalle göbek hizası); pantolonda EU 48 (= W32) oluyor (büyük ihtimalle düşük/orta bel, kalça kemiğine oturan model). İkisi çelişmez: ölçüm yeri farklı.
@@ -52,6 +52,7 @@ Akdeniz smart-casual, İtalyan silüet: yumuşak omuzlu astarsız ceket, yüksek
 - Yağmur botu almayacak; mevcut süet chelsea'yı yağmurda da giyecek. Karar verildi, tekrar önerme.
 - Tütün kaban ile taba mont aynı parça ve eskiden vardı; yeni kaban alınmadı.
 - Denim istemiyor; önerme.
+- Tütün ve koyu zeytin örgü polo uzun kol ama ince, 30 °C poliklinikte terletmiyor (kullanıcı beyanı). Üç polo da hastane içi tek katman olarak geçerli. Haftalık plan: 2 gün polo + 3 gün gömlek; yalnızca gömlek dizme.
 - Renkli parçalar (pas, bordo, hardal): her biri haftada EN FAZLA bir gün; bu üst sınır, kota değil. Her hafta hepsini giydirme. Haftada 0-1 renkli gün varsayılan, hafta hafta değiştir; bazı haftalar tamamen sakin olabilir.
 - Seyahatte az parça ister: 8 gün için 19 parçayı reddetti. Varsayılan küçük bavul, tekrar giyimli plan.
 - Mevcut bej pantolon dolaba koşullu eklendi (koyu veya renkli üstle). 'Açık pantolon yok' kuralı yeni alım için geçerli, eldeki parçayı dışlamaz. Kullanıcı eldeki parçaların listeye girmesini istiyor: bir parçayı dışarıda bırakıyorsan nedenini açıkça yaz. Hafta sonu da pantolon.
