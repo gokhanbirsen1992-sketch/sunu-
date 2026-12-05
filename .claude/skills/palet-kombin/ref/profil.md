@@ -52,6 +52,7 @@ Akdeniz smart-casual, İtalyan silüet: yumuşak omuzlu astarsız ceket, yüksek
 - Yağmur botu almayacak; mevcut süet chelsea'yı yağmurda da giyecek. Karar verildi, tekrar önerme.
 - Tütün kaban ile taba mont aynı parça ve eskiden vardı; yeni kaban alınmadı.
 - Denim istemiyor; önerme.
+- Renkli parçalar (pas, bordo, hardal): her biri haftada EN FAZLA bir gün; bu üst sınır, kota değil. Her hafta hepsini giydirme. Haftada 0-1 renkli gün varsayılan, hafta hafta değiştir; bazı haftalar tamamen sakin olabilir.
 - Seyahatte az parça ister: 8 gün için 19 parçayı reddetti. Varsayılan küçük bavul, tekrar giyimli plan.
 - Mevcut bej pantolon dolaba koşullu eklendi (koyu veya renkli üstle). 'Açık pantolon yok' kuralı yeni alım için geçerli, eldeki parçayı dışlamaz. Kullanıcı eldeki parçaların listeye girmesini istiyor: bir parçayı dışarıda bırakıyorsan nedenini açıkça yaz. Hafta sonu da pantolon.
 - Mevcut süet chelsea (tütün-taba, krep taban) hafta sonu botu olarak kabul; 'süet yok' kuralı yalnızca yağmur ve hastane için.
