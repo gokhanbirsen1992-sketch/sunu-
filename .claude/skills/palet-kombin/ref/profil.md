@@ -4,7 +4,7 @@
 - 185 cm / 100 kg, geniş gövde. Sıcak-buğday ten, koyu saç-sakal, topuz, kol dövmesi, küpe. Yüksek kontrast.
 - Çocuk gastroenteroloji uzmanı, Antalya. Hastanede önlük yok; blazer rutin günde giyilmez, yalnızca toplantıda. Gün boyu görünen: iç katman + pantolon + ayakkabı.
 - Bakım (kuru temizleme, elde yıkama) sorun değil.
-- Blazer yalnızca toplantı, kongre ve özel gün için (kullanıcı kararı). Rutin hastane git-gelinde blazer önerme. Git-gel katmanı: ılık gün camel hırka veya ekru kazak, serin gün tütün mont, yağmur bej trençkot.
+- Blazer yalnızca toplantı, kongre ve özel gün için (kullanıcı kararı). Rutin hastane git-gelinde blazer önerme. Git-gel katmanı: ılık gün camel hırka, camel kazak, koyu zeytin kazak veya ekru kazak (sırayla, hep aynısı değil), serin gün tütün mont, yağmur bej trençkot.
 - Poliklinik içi 30 °C'yi buluyor (kullanıcı beyanı). Hastane içi kombin TEK KATMAN: poplin gömlek (kol kıvrık) veya kısa kol polo + pantolon. Kazak ve hırka içeride giyilmez (polo serbest); yalnızca dışarı çıkış veya serin gün katmanı. Renk yükünü gömlek taşır.
 
 ## Beden (çözülmedi, önce sor)

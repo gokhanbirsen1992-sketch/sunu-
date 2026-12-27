@@ -10,7 +10,7 @@ Amaç: kullanıcı ürünü kendisi seçer; bu skill yalnızca **hangi üründe 
 ## 0. Önce oku
 - `ref/profil.md` — vücut, ten, bağlam (hastane, Antalya), stil kararları, öğrenilmiş tercihler.
 - `ref/palet.json` — renkler (hex), roller, ürün×renk matrisi (I/O/X), sayım kuralları, `magaza_modu`, `renk_esleme` (vizon, mink, terracotta gibi mağaza adları).
-- `ref/gecmis.json` — önerilen haftalar; haftalık kombin kurmadan önce oku, son 4 haftanın üst + pantolon eşleşmesini tekrar etme, yeni haftayı sona ekle.
+- `ref/gecmis.json` — önerilen haftalar; haftalık kombin kurmadan önce oku, son 4 haftanın üst + pantolon eşleşmesini tekrar etme, yeni haftayı sona ekle. Dolapta olup son 4 haftada hiç önerilmemiş parça varsa önce onu değerlendir; koyamıyorsan nedenini yaz.
 - `ref/dolap.json` — seçilmiş dolap (parça, renk, alternatifler, zincirleme şartlar, satın alma turu), Prag kapsülü.
 
 Bu dosyalar karar kaynağıdır. Bellekten renk veya beden uydurma; beden `profil.md`'de "çözülmedi" ise kullanıcıya sor.
