@@ -1,0 +1,212 @@
+{
+ "aciklama": "Kullanıcıya önerilen hafta içi kombinler (giyildiği doğrulanmış değil). Yeni hafta kurmadan önce oku: son 4 haftanın üst + pantolon eşleşmesini tekrar etme, renkli parçayı (hardal, bordo) haftadan haftaya değiştir. Yeni haftayı sona ekle.",
+ "haftalar": [
+  {
+   "baslangic": "2026-12-07",
+   "gunler": [
+    {
+     "gun": "Pazartesi",
+     "ust": "koyu kahve gömlek",
+     "gitgel": [
+      "ekru kazak"
+     ],
+     "pantolon": "bej pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Salı",
+     "ust": "tütün polo",
+     "gitgel": [
+      "ekru kazak"
+     ],
+     "pantolon": "zeytin pantolon",
+     "ayakkabi": "kahve loafer"
+    },
+    {
+     "gun": "Çarşamba",
+     "ust": "ekru tişört",
+     "gitgel": [
+      "camel hırka"
+     ],
+     "pantolon": "vizon pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Perşembe",
+     "ust": "koyu zeytin polo",
+     "gitgel": [
+      "camel hırka"
+     ],
+     "pantolon": "koyu kahve pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Cuma",
+     "ust": "bordo gömlek",
+     "gitgel": [
+      "ekru kazak"
+     ],
+     "pantolon": "haki keten pantolon",
+     "ayakkabi": "kahve loafer"
+    }
+   ]
+  },
+  {
+   "baslangic": "2026-12-14",
+   "gunler": [
+    {
+     "gun": "Pzt",
+     "ust": "krem gömlek",
+     "gitgel": [
+      "tütün mont"
+     ],
+     "pantolon": "zeytin pantolon",
+     "ayakkabi": "kahve loafer"
+    },
+    {
+     "gun": "Sal",
+     "ust": "koyu yeşil polo",
+     "gitgel": [
+      "ekru kazak",
+      "bej trençkot"
+     ],
+     "pantolon": "vizon pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Çar",
+     "ust": "haki tişört",
+     "gitgel": [
+      "camel hırka",
+      "tütün mont"
+     ],
+     "pantolon": "koyu kahve pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Per",
+     "ust": "hardal gömlek",
+     "gitgel": [
+      "tütün mont"
+     ],
+     "pantolon": "bej pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Cum",
+     "ust": "tütün polo",
+     "gitgel": [
+      "ekru kazak",
+      "tütün mont"
+     ],
+     "pantolon": "haki keten pantolon",
+     "ayakkabi": "kahve loafer"
+    }
+   ]
+  },
+  {
+   "baslangic": "2026-12-21",
+   "gunler": [
+    {
+     "gun": "Pzt",
+     "ust": "zeytin gömlek",
+     "gitgel": [
+      "ekru kazak"
+     ],
+     "pantolon": "bej pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Sal",
+     "ust": "koyu zeytin polo",
+     "gitgel": [
+      "camel hırka"
+     ],
+     "pantolon": "vizon pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Çar",
+     "ust": "bordo gömlek",
+     "gitgel": [
+      "camel hırka"
+     ],
+     "pantolon": "koyu kahve pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Per",
+     "ust": "ekru tişört",
+     "gitgel": [
+      "camel hırka",
+      "bej trençkot"
+     ],
+     "pantolon": "zeytin pantolon",
+     "ayakkabi": "kahve loafer"
+    },
+    {
+     "gun": "Cum",
+     "ust": "koyu kahve gömlek",
+     "gitgel": [
+      "ekru kazak"
+     ],
+     "pantolon": "haki keten pantolon",
+     "ayakkabi": "kahve loafer"
+    }
+   ]
+  },
+  {
+   "baslangic": "2026-12-28",
+   "gunler": [
+    {
+     "gun": "Pzt",
+     "ust": "krem gömlek",
+     "gitgel": [
+      "tütün mont"
+     ],
+     "pantolon": "vizon pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Sal",
+     "ust": "koyu yeşil polo",
+     "gitgel": [
+      "tütün mont"
+     ],
+     "pantolon": "bej pantolon",
+     "ayakkabi": "kahve loafer"
+    },
+    {
+     "gun": "Çar",
+     "ust": "zeytin gömlek",
+     "gitgel": [
+      "ekru kazak",
+      "tütün mont"
+     ],
+     "pantolon": "koyu kahve pantolon",
+     "ayakkabi": "koyu kahve loafer"
+    },
+    {
+     "gun": "Per",
+     "ust": "ekru gömlek",
+     "gitgel": [
+      "camel hırka",
+      "tütün mont"
+     ],
+     "pantolon": "zeytin pantolon",
+     "ayakkabi": "kahve loafer"
+    },
+    {
+     "gun": "Cum",
+     "ust": "haki tişört",
+     "gitgel": [
+      "ekru kazak",
+      "tütün mont"
+     ],
+     "pantolon": "vizon pantolon",
+     "ayakkabi": "süet chelsea"
+    }
+   ]
+  }
+ ]
+}
